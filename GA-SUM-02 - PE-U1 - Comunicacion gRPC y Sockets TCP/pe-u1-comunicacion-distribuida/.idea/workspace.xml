@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="38b3926f-c510-4662-a13e-92976ddfe6e3" name="Changes" comment="Configuración de proyecto Maven y nodos base del sistema distribuido" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$/../.." value="Farinango" />
+      </map>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../.." />
+    <option name="UPDATE_TYPE" value="REBASE" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;ffarinangog2&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/JeremyGaibor/Aplicaciones-Distribuidas.git&quot;,
+    &quot;accountId&quot;: &quot;6162df60-4041-448d-ac84-1de2f48b0bed&quot;
+  }
+}</component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0000000000355835" />
+      <entry key="MS500" value="1.0081329812319642" />
+      <entry key="S2" value="1.3011502740730014" />
+      <entry key="S5" value="1.7503614684149822" />
+      <entry key="S10" value="2.8630803383185395" />
+      <entry key="S30" value="7.556346841686072" />
+      <entry key="S60" value="10.78272857697292" />
+      <entry key="M2" value="13.075591043427105" />
+      <entry key="M5" value="14.743711578091448" />
+      <entry key="M10" value="15.356429739603715" />
+      <entry key="M15" value="15.567446343020423" />
+      <entry key="M30" value="15.781949622627925" />
+      <entry key="H1" value="15.890527605753743" />
+      <entry key="H2" value="15.945151520483332" />
+      <entry key="H4" value="15.972547629284312" />
+      <entry key="D1" value="15.995420692669361" />
+      <entry key="W1" value="15.999345717362207" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.9526379980764547" />
+      <entry key="MS500" value="0.9983305948284708" />
+      <entry key="S2" value="1.297374041807028" />
+      <entry key="S5" value="1.7480040094849056" />
+      <entry key="S10" value="2.85986274416253" />
+      <entry key="S30" value="7.550341768432804" />
+      <entry key="S60" value="10.777669302740671" />
+      <entry key="M2" value="13.072282767563426" />
+      <entry key="M5" value="14.742154070851969" />
+      <entry key="M10" value="15.355607277016412" />
+      <entry key="M15" value="15.566887945290453" />
+      <entry key="M30" value="15.781665281964296" />
+      <entry key="H1" value="15.89038413146481" />
+      <entry key="H2" value="15.94507945500993" />
+      <entry key="H4" value="15.97251151417127" />
+      <entry key="D1" value="15.995414662017657" />
+      <entry key="W1" value="15.999344855559396" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3ECDr9tbvWVTUaGmdHD4Wi4oN1A" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Maven. [org.apache.maven.plugins:maven-archetype-plugin:RELEASE:generate].executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "main",
+    "ignore.virus.scanning.warn.message": "true",
+    "junie.onboarding.icon.badge.shown": "true",
+    "kotlin-language-version-configured": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Project",
+    "project.structure.proportion": "0.0",
+    "project.structure.side.proportion": "0.0",
+    "to.speed.mode.migration.done": "true",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="ec.edu.uteq.distribuidas.common" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-37e91769500f-intellij.indexing.shared.core-IU-261.24374.151" />
+        <option value="bundled-js-predefined-d6986cc7102b-31caf2ab9e3c-JavaScript-IU-261.24374.151" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="38b3926f-c510-4662-a13e-92976ddfe6e3" name="Changes" comment="" />
+      <created>1779673861342</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1779673861342</updated>
+      <workItem from="1779673862552" duration="610000" />
+      <workItem from="1779674542339" duration="351000" />
+      <workItem from="1779674917566" duration="1455000" />
+      <workItem from="1779677178844" duration="369000" />
+    </task>
+    <task id="LOCAL-00001" summary="Configuración de proyecto Maven y nodos base del sistema distribuido">
+      <option name="closed" value="true" />
+      <created>1779675188463</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1779675188463</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Configuración de proyecto Maven y nodos base del sistema distribuido" />
+    <option name="LAST_COMMIT_MESSAGE" value="Configuración de proyecto Maven y nodos base del sistema distribuido" />
+  </component>
+</project>

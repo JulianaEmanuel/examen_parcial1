@@ -6,10 +6,8 @@
         <sourceOutputDir name="target/generated-sources/annotations" />
         <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
         <outputRelativeToContentRoot value="true" />
+        <module name="pe-u1-comunicacion-distribuida" />
       </profile>
     </annotationProcessing>
-    <bytecodeTargetLevel>
-      <module name="pe-u1-comunicacion-distribuida" target="21" />
-    </bytecodeTargetLevel>
   </component>
 </project>

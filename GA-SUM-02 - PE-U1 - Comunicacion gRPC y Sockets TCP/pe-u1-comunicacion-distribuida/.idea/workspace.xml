@@ -4,7 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="38b3926f-c510-4662-a13e-92976ddfe6e3" name="Changes" comment="Configuración de proyecto Maven y nodos base del sistema distribuido" />
+    <list default="true" id="38b3926f-c510-4662-a13e-92976ddfe6e3" name="Changes" comment="Configuración de proyecto Maven y nodos base del sistema distribuido">
+      <change afterPath="$PROJECT_DIR$/src/main/proto/comunicacion.proto" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -109,6 +111,7 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "Maven. [org.apache.maven.plugins:maven-archetype-plugin:RELEASE:generate].executor": "Run",
+    "Maven.pe-u1-comunicacion-distribuida [compile].executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
@@ -116,10 +119,11 @@
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
     "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
-    "git-widget-placeholder": "main",
+    "git-widget-placeholder": "Farinango",
     "ignore.virus.scanning.warn.message": "true",
     "junie.onboarding.icon.badge.shown": "true",
     "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/HP/IdeaProjects/Aplicaciones-Distribuidas/GA-SUM-02 - PE-U1 - Comunicacion gRPC y Sockets TCP/pe-u1-comunicacion-distribuida",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
@@ -156,6 +160,7 @@
       <workItem from="1779674542339" duration="351000" />
       <workItem from="1779674917566" duration="1455000" />
       <workItem from="1779677178844" duration="369000" />
+      <workItem from="1779683187936" duration="596000" />
     </task>
     <task id="LOCAL-00001" summary="Configuración de proyecto Maven y nodos base del sistema distribuido">
       <option name="closed" value="true" />

@@ -4,9 +4,6 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="38b3926f-c510-4662-a13e-92976ddfe6e3" name="Changes" comment="Configuración de proyecto Maven y nodos base del sistema distribuido">
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -118,7 +115,6 @@
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
     "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
-    "git-widget-placeholder": "Rebasing Farinango",
     "ignore.virus.scanning.warn.message": "true",
     "junie.onboarding.icon.badge.shown": "true",
     "kotlin-language-version-configured": "true",
@@ -157,7 +153,6 @@
       <workItem from="1779673862552" duration="610000" />
       <workItem from="1779674542339" duration="351000" />
       <workItem from="1779674917566" duration="1455000" />
-      <workItem from="1779677178844" duration="807000" />
     </task>
     <task id="LOCAL-00001" summary="Configuración de proyecto Maven y nodos base del sistema distribuido">
       <option name="closed" value="true" />
@@ -167,15 +162,6 @@
       <option name="project" value="LOCAL" />
       <updated>1779675188463</updated>
     </task>
-    <task id="LOCAL-00002" summary="Configuración de proyecto Maven y nodos base del sistema distribuido">
-      <option name="closed" value="true" />
-      <created>1779677689187</created>
-      <option name="number" value="00002" />
-      <option name="presentableId" value="LOCAL-00002" />
-      <option name="project" value="LOCAL" />
-      <updated>1779677689187</updated>
-    </task>
-    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">

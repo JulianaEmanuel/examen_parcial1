@@ -1,0 +1,21 @@
+syntax = "proto3";
+
+package comunicacion;
+
+service ComunicacionService {
+  rpc EnviarMensaje (MensajeRequest) returns (MensajeResponse);
+}
+
+message MensajeRequest {
+  string emisor = 1;
+  string receptor = 2;
+  string contenido = 3;
+  int32 tiempo_lamport = 4;
+}
+
+message MensajeResponse {
+  string emisor = 1;
+  string receptor = 2;
+  string contenido = 3;
+  int32 tiempo_lamport = 4;
+}

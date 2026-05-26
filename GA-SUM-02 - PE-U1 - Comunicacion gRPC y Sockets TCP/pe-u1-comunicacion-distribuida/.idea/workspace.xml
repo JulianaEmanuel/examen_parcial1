@@ -5,7 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="38b3926f-c510-4662-a13e-92976ddfe6e3" name="Changes" comment="Configuración de proyecto Maven y nodos base del sistema distribuido">
-      <change afterPath="$PROJECT_DIR$/src/main/proto/comunicacion.proto" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -37,7 +37,7 @@
   <component name="GithubPullRequestsUISettings">{
   &quot;selectedUrlAndAccountId&quot;: {
     &quot;url&quot;: &quot;https://github.com/JeremyGaibor/Aplicaciones-Distribuidas.git&quot;,
-    &quot;accountId&quot;: &quot;6162df60-4041-448d-ac84-1de2f48b0bed&quot;
+    &quot;accountId&quot;: &quot;95a318c8-06e6-4cd1-b3aa-9a8a2a3bc21a&quot;
   }
 }</component>
   <component name="NextEditCompletionFeaturesState">
@@ -108,38 +108,126 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Maven. [org.apache.maven.plugins:maven-archetype-plugin:RELEASE:generate].executor": "Run",
-    "Maven.pe-u1-comunicacion-distribuida [compile].executor": "Run",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
-    "git-widget-placeholder": "Farinango",
-    "ignore.virus.scanning.warn.message": "true",
-    "junie.onboarding.icon.badge.shown": "true",
-    "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "C:/Users/HP/IdeaProjects/Aplicaciones-Distribuidas/GA-SUM-02 - PE-U1 - Comunicacion gRPC y Sockets TCP/pe-u1-comunicacion-distribuida",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "project.structure.last.edited": "Project",
-    "project.structure.proportion": "0.0",
-    "project.structure.side.proportion": "0.0",
-    "to.speed.mode.migration.done": "true",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.Nodo1Grpc.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Nodo1TCP.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Nodo2Grpc.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Nodo2TCP.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Nodo3Grpc.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Nodo3TCP.executor&quot;: &quot;Run&quot;,
+    &quot;Application.PruebaGrpc.executor&quot;: &quot;Run&quot;,
+    &quot;Application.PruebaTCP.executor&quot;: &quot;Run&quot;,
+    &quot;Maven. [org.apache.maven.plugins:maven-archetype-plugin:RELEASE:generate].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.pe-u1-comunicacion-distribuida [compile].executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;Gaibor&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/Jeremy Gaibor/Documents/GitHub/GA-SUM-02 - PE-U1 - Comunicacion gRPC y Sockets TCP/pe-u1-comunicacion-distribuida/src/main&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Project&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.0&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\Jeremy Gaibor\Documents\GitHub\GA-SUM-02 - PE-U1 - Comunicacion gRPC y Sockets TCP\pe-u1-comunicacion-distribuida\src\main" />
+      <recent name="C:\Users\Jeremy Gaibor\Documents\GitHub\GA-SUM-02 - PE-U1 - Comunicacion gRPC y Sockets TCP\pe-u1-comunicacion-distribuida\src\main\java\ec\edu\uteq\distribuidas" />
+    </key>
     <key name="CopyClassDialog.RECENTS_KEY">
       <recent name="ec.edu.uteq.distribuidas.common" />
     </key>
+  </component>
+  <component name="RunManager" selected="Application.PruebaGrpc">
+    <configuration name="Nodo1Grpc" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="ec.edu.uteq.distribuidas.grpc.nodos.Nodo1Grpc" />
+      <module name="pe-u1-comunicacion-distribuida" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="ec.edu.uteq.distribuidas.grpc.nodos.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Nodo2Grpc" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="ec.edu.uteq.distribuidas.grpc.nodos.Nodo2Grpc" />
+      <module name="pe-u1-comunicacion-distribuida" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="ec.edu.uteq.distribuidas.grpc.nodos.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Nodo3Grpc" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="ec.edu.uteq.distribuidas.grpc.nodos.Nodo3Grpc" />
+      <module name="pe-u1-comunicacion-distribuida" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="ec.edu.uteq.distribuidas.grpc.nodos.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="PruebaGrpc" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="ec.edu.uteq.distribuidas.grpc.PruebaGrpc" />
+      <module name="pe-u1-comunicacion-distribuida" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="ec.edu.uteq.distribuidas.grpc.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="PruebaTCP" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="ec.edu.uteq.distribuidas.tcp.PruebaTCP" />
+      <module name="pe-u1-comunicacion-distribuida" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="ec.edu.uteq.distribuidas.tcp.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.PruebaGrpc" />
+        <item itemvalue="Application.Nodo3Grpc" />
+        <item itemvalue="Application.Nodo2Grpc" />
+        <item itemvalue="Application.Nodo1Grpc" />
+        <item itemvalue="Application.PruebaTCP" />
+      </list>
+    </recent_temporary>
   </component>
   <component name="SharedIndexes">
     <attachedChunks>
@@ -161,6 +249,8 @@
       <workItem from="1779674917566" duration="1455000" />
       <workItem from="1779677178844" duration="369000" />
       <workItem from="1779683187936" duration="596000" />
+      <workItem from="1779685070908" duration="166000" />
+      <workItem from="1779685329488" duration="67000" />
     </task>
     <task id="LOCAL-00001" summary="Configuración de proyecto Maven y nodos base del sistema distribuido">
       <option name="closed" value="true" />

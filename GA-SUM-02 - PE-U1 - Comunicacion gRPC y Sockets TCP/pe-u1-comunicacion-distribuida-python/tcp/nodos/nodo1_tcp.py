@@ -1,0 +1,22 @@
+from common.nodo import NODO1
+from common.reloj_lamport import RelojLamport
+
+
+class Nodo1TCP:
+    def __init__(self):
+        self.nodo = NODO1
+        self.nombre = NODO1.nombre
+        self.puerto = NODO1.puerto_tcp
+        self.reloj = RelojLamport()
+
+    def enviar_mensaje(self):
+        return self.reloj.incrementar()
+
+    def recibir_mensaje(self, tiempo_recibido):
+        return self.reloj.actualizar(tiempo_recibido)
+
+    def obtener_tiempo(self):
+        return self.reloj.obtener_tiempo()
+
+    def generar_mensaje(self, numero):
+        return f"Mensaje TCP #{numero} enviado desde {self.nombre}"

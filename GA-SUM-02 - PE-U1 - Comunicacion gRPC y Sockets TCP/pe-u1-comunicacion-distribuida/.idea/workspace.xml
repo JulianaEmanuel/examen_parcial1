@@ -5,6 +5,8 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="38b3926f-c510-4662-a13e-92976ddfe6e3" name="Changes" comment="Configuración de proyecto Maven y nodos base del sistema distribuido">
+      <change beforePath="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_rebase_[Changes]/shelved.patch" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_rebase__Changes_.xml" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -127,11 +129,11 @@
     &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
     &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
     &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;Gaibor&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
     &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
     &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
     &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;C:/Users/Jeremy Gaibor/Documents/GitHub/GA-SUM-02 - PE-U1 - Comunicacion gRPC y Sockets TCP/pe-u1-comunicacion-distribuida/src/main&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/Labo_0.02/Documents/Repositorio-Jeremy/GA-SUM-02 - PE-U1 - Comunicacion gRPC y Sockets TCP/pe-u1-comunicacion-distribuida&quot;,
     &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
     &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
     &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
@@ -232,8 +234,8 @@
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-jdk-30f59d01ecdd-37e91769500f-intellij.indexing.shared.core-IU-261.24374.151" />
-        <option value="bundled-js-predefined-d6986cc7102b-31caf2ab9e3c-JavaScript-IU-261.24374.151" />
+        <option value="bundled-jdk-9823dce3aa75-fbdcb00ec9e3-intellij.indexing.shared.core-IU-251.26094.121" />
+        <option value="bundled-js-predefined-d6986cc7102b-b26f3e71634d-JavaScript-IU-251.26094.121" />
       </set>
     </attachedChunks>
   </component>
@@ -251,6 +253,9 @@
       <workItem from="1779683187936" duration="596000" />
       <workItem from="1779685070908" duration="166000" />
       <workItem from="1779685329488" duration="67000" />
+      <workItem from="1780406953623" duration="21000" />
+      <workItem from="1780407012833" duration="26000" />
+      <workItem from="1780407083475" duration="8000" />
     </task>
     <task id="LOCAL-00001" summary="Configuración de proyecto Maven y nodos base del sistema distribuido">
       <option name="closed" value="true" />
